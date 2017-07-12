@@ -18,3 +18,7 @@
      * Twitter lib
 * [CRAN](https://github.com/AFIT-R/anomalyDetection)
      * GPL-3.0 license
+
+# Java
+
+* [EGADS](https://github.com/yahoo/egads)
