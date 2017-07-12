@@ -3,7 +3,7 @@
 * [Luminol](https://github.com/linkedin/luminol)
      * Appach license python library on Github
      * Timeseries based approach
-* Pyculiarity](https://github.com/nicolasmiller/pyculiarity)
+* [Pyculiarity](https://github.com/nicolasmiller/pyculiarity)
      * GNU license python library on Github
      * Timeseries based approach
      * Origin in twitter [AnomalyDetection R package](https://github.com/twitter/AnomalyDetection)
