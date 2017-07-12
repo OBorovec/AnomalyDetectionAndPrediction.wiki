@@ -10,3 +10,7 @@
 * Trend change detection
 
 # Text log mining and analysis
+
+## Algorithms
+
+* TD-IDF
