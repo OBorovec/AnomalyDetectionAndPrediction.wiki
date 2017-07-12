@@ -20,3 +20,4 @@
      * part of Elastic [Platinum licence](https://www.elastic.co/subscriptions#request-info) 
 * [Anomaly](https://anomaly.io/)
 * [DataDog](http://docs.datadoghq.com/)
+* [Statsbot](https://statsbot.co/)
