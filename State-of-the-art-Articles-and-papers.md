@@ -1,2 +1,8 @@
+# Papers
+
 * 2016: [Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
 * 2016: Experience Report: System Log Analysis for Anomaly Detection - no free copy
+
+# Internet articles
+
+* [Anomaly detection in Python](https://www.lynda.com/Business-Intelligence-tutorials/Anomaly-detection-Python/475936/529731-4.html#tab)
