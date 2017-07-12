@@ -6,3 +6,4 @@
 # Internet articles
 
 * [Anomaly detection in Python](https://www.lynda.com/Business-Intelligence-tutorials/Anomaly-detection-Python/475936/529731-4.html#tab)
+* [Top Machine Learning Anomaly Detection Companies](https://www.ventureradar.com/keyword/Machine%20Learning%20Anomaly%20Detection)
