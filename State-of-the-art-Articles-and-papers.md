@@ -1,1 +1,1 @@
-TBD
+* [Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
