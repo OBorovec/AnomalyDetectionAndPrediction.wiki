@@ -8,3 +8,5 @@
 * Zero detection
 * Boundary crossing detection
 * Trend change detection
+
+# Text log mining and analysis
