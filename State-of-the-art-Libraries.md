@@ -2,10 +2,15 @@
 
 * [Luminol](https://github.com/linkedin/luminol)
      * Appach license python library on Github
+     * Timeseries based approach
 * [Pyculiarity](https://github.com/nicolasmiller/pyculiarity)
      * GNU license python library on Github
+     * Timeseries based approach
      * Origin in twitter [AnomalyDetection R package](https://github.com/twitter/AnomalyDetection)
      * [pyculiarity 0.0.2 package](https://pypi.python.org/pypi/pyculiarity/0.0.2)
+* [Lsanomaly]()
+     * Probabilistic outlier detection model
+     * [lsanomaly 0.1.3 package](https://pypi.python.org/pypi/lsanomaly)
 
 # R
 
