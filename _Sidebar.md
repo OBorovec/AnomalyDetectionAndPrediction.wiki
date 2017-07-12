@@ -1,0 +1,6 @@
+* [Home](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki)
+* [State of the art](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art)
+     * [Approaches]()
+     * [Solutions]()
+     * [Libraries]()
+* [My approach]()
