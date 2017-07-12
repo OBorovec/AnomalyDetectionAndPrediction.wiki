@@ -3,4 +3,5 @@
      * [Approaches](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Approaches)
      * [Solutions](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Solutions)
      * [Libraries](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Libraries)
+     * [Articles and papers](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Articles-and-papers)
 * [My approach](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/My-approach)
