@@ -10,7 +10,7 @@
      * Timeseries based approach
      * Origin in twitter [AnomalyDetection R package](https://github.com/twitter/AnomalyDetection)
      * [pyculiarity 0.0.2 package](https://pypi.python.org/pypi/pyculiarity/0.0.2)
-* [Lsanomaly]()
+* [Lsanomaly](https://github.com/lsanomaly/lsanomaly)
      * Probabilistic outlier detection model
      * [lsanomaly 0.1.3 package](https://pypi.python.org/pypi/lsanomaly)
 
