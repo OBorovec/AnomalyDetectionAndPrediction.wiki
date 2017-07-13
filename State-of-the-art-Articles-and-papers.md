@@ -8,6 +8,7 @@
 * [Top Machine Learning Anomaly Detection Companies](https://www.ventureradar.com/keyword/Machine%20Learning%20Anomaly%20Detection)
 * [Introduction to Anomaly Detection](http://www.kdnuggets.com/2017/04/datascience-introduction-anomaly-detection.html)
 * [Time Series Anomaly Detection Algorithms](https://blog.statsbot.co/time-series-anomaly-detection-algorithms-1cef5519aef2)
+* [Data Science tricks: Simple anomaly detection for metrics with a weekly pattern](https://medium.com/@iliasfl/data-science-tricks-simple-anomaly-detection-for-metrics-with-a-weekly-pattern-2e236970d77)
 
 # Lectures
 * [Detection Algorithms for Biosurveillance: A tutorial](http://www.cs.cmu.edu/~./awm/tutorials/biosurv01.pdf)
