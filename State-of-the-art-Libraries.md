@@ -13,6 +13,7 @@
 * [Lsanomaly](https://github.com/lsanomaly/lsanomaly)
      * Probabilistic outlier detection model
      * [lsanomaly 0.1.3 package](https://pypi.python.org/pypi/lsanomaly)
+* [Standart models](http://www.statsmodels.org/stable/index.html)
 
 ## R
 
