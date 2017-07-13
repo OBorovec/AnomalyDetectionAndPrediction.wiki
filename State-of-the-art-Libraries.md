@@ -4,6 +4,7 @@
 
 * [Luminol](https://github.com/linkedin/luminol)
      * Appach license python library on Github
+     * LinkedIn
      * Timeseries based approach
 * [Pyculiarity](https://github.com/nicolasmiller/pyculiarity)
      * GNU license python library on Github
