@@ -5,3 +5,4 @@
      * [Libraries](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Libraries)
      * [Articles and papers](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/State-of-the-art-Articles-and-papers)
 * [My approach](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/My-approach)
+* [Datasets](https://github.com/OBorovec/AnomalyDetectionAndPrediction/wiki/Datasets)
