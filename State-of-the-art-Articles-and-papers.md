@@ -1,9 +1,26 @@
 # Papers
 
+* 2008: [Mining Console Logs for Large-Scale System Problem Detection](https://www.usenix.org/event/sysml08/tech/full_papers/xu/xu_html/)
+* 2009: [Online Anomaly Prediction for Robust Cluster Systems](http://ai2-s2-pdfs.s3.amazonaws.com/b83e/1b29469b3613081c435284ddabfc9dc91116.pdf)
+* 2009: [Online System Problem Detection by Mining Patterns of Console Logs](http://sydney.edu.au/engineering/it/~info4990/papersForInfo5993Refereeing/0804_Xu.pdf)
+* 2010: [Adaptive System Anomaly Prediction for Large-Scale Hosting Infrastructures](https://pdfs.semanticscholar.org/ac71/f250ee69299c82641dd1f72c18ad00c47f54.pdf)
+* 2010: [Detecting Large-Scale System Problems by Mining Console Logs](http://machinelearning.wustl.edu/mlpapers/paper_files/icml2010_XuHFPJ10.pdf)
+* 2013: [Automatic Log Analysis using Machine Learning - Awesome Automatic Log Analysis version 2.0](http://www.diva-portal.org/smash/get/diva2:667650/FULLTEXT01.pdf)
+* 2013: [Real-Time Computer Network Anomaly Detection Using Machine Learning Techniques](http://www.jacn.net/papers/1-T055.pdf)
+* 2014: [Anomaly Detection in Application Performance Monitoring Data](https://www.elastic.co/assets/blt1338d14117ef78ae/anomaly-detection-in-apm-data.pdf)
+* 2015: [Anomaly Detection from Log Files Using Data Mining Techniques](http://jbreier.com/files/papers/icisa_2015.pdf)
+* 2015: [Real-Time Network Anomaly Detection System Using Machine Learning](http://ieeexplore.ieee.org/abstract/document/7149025/) - no free copy
+* 2015: []()
+* 2015: []()
 * 2015: [Generic and Scalable Framework for Automated Time-series Anomaly Detection](https://s.yimg.com/ge/labs/v2/uploads/kdd2015.pdf)
      * https://github.com/cuhk-cse/loglizer
+* 2016: []()
+* 2016: []()
+* 2016: []()
+* 2016: []()
 * 2016: [Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
 * 2016: [Experience Report: System Log Analysis for Anomaly Detection](http://www.cse.cuhk.edu.hk/lyu/_media/conference/slhe_issre16.pdf?id=students%3Aphd&cache=cache)
+* 2016: [Machine-Learning Based Approaches for Anomaly Detection and Classification in Cellular Networks](http://tma.ifip.org/2016/papers/tma2016-final50.pdf)
 
 # Internet articles
 
