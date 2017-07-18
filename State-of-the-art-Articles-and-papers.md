@@ -2,7 +2,7 @@
 
 * 2015: [Generic and Scalable Framework for Automated Time-series Anomaly Detection](https://s.yimg.com/ge/labs/v2/uploads/kdd2015.pdf)
 * 2016: [Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
-* 2016: Experience Report: System Log Analysis for Anomaly Detection - no free copy
+* 2016: [Experience Report: System Log Analysis for Anomaly Detection](http://www.cse.cuhk.edu.hk/lyu/_media/conference/slhe_issre16.pdf?id=students%3Aphd&cache=cache)
 
 # Internet articles
 
