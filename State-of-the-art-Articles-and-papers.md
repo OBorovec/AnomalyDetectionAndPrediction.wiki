@@ -30,6 +30,7 @@
 * [Data Science tricks: Simple anomaly detection for metrics with a weekly pattern](https://medium.com/@iliasfl/data-science-tricks-simple-anomaly-detection-for-metrics-with-a-weekly-pattern-2e236970d77)
 * [How to Decompose Time Series Data into Trend and Seasonality](http://machinelearningmastery.com/decompose-time-series-data-trend-seasonality/)
 * [Introduction to Anomaly Detection](https://www.datascience.com/blog/intro-to-anomaly-detection-learn-data-science-tutorials)
+* [Anomaly Detection in Time Series using Auto Encoders](http://philipperemy.github.io/anomaly-detection/)
 
 # Lectures
 * [Detection Algorithms for Biosurveillance: A tutorial](http://www.cs.cmu.edu/~./awm/tutorials/biosurv01.pdf)
