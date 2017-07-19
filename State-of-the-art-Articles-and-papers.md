@@ -5,6 +5,7 @@
 * 2009: [Online System Problem Detection by Mining Patterns of Console Logs](http://sydney.edu.au/engineering/it/~info4990/papersForInfo5993Refereeing/0804_Xu.pdf)
 * 2010: [Adaptive System Anomaly Prediction for Large-Scale Hosting Infrastructures](https://pdfs.semanticscholar.org/ac71/f250ee69299c82641dd1f72c18ad00c47f54.pdf)
 * 2010: [Detecting Large-Scale System Problems by Mining Console Logs](http://machinelearning.wustl.edu/mlpapers/paper_files/icml2010_XuHFPJ10.pdf)
+* 2010: [Anomaly Detection of Time Series](https://conservancy.umn.edu/bitstream/handle/11299/92985/?sequence=1)
 * 2013: [Automatic Log Analysis using Machine Learning - Awesome Automatic Log Analysis version 2.0](http://www.diva-portal.org/smash/get/diva2:667650/FULLTEXT01.pdf)
 * 2013: [Real-Time Computer Network Anomaly Detection Using Machine Learning Techniques](http://www.jacn.net/papers/1-T055.pdf)
 * 2014: [Anomaly Detection in Application Performance Monitoring Data](https://www.elastic.co/assets/blt1338d14117ef78ae/anomaly-detection-in-apm-data.pdf)
