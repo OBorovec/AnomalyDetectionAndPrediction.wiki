@@ -35,3 +35,4 @@
 # Lectures
 * [Detection Algorithms for Biosurveillance: A tutorial](http://www.cs.cmu.edu/~./awm/tutorials/biosurv01.pdf)
 * [Anomaly detection in Python](https://www.lynda.com/Business-Intelligence-tutorials/Anomaly-detection-Python/475936/529731-4.html#tab)
+* [Time Series Basics](https://onlinecourses.science.psu.edu/stat510/?q=book/export/html/41)
