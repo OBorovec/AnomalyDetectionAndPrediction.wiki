@@ -14,7 +14,8 @@
 * [Lsanomaly](https://github.com/lsanomaly/lsanomaly)
      * Probabilistic outlier detection model
      * [lsanomaly 0.1.3 package](https://pypi.python.org/pypi/lsanomaly)
-* [Standart models](http://www.statsmodels.org/stable/index.html)
+* [Standart models](https://github.com/statsmodels/statsmodels)
+     * [Web page](http://www.statsmodels.org/stable/index.html)
 * [P4J](https://github.com/phuijse/P4J)
      * Harmonic regression
 
