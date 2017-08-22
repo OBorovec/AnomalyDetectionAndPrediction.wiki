@@ -38,4 +38,4 @@
 * [Time Series Basics](https://onlinecourses.science.psu.edu/stat510/?q=book/export/html/41)
 
 # Videos
-*[Data Science - Part X - Time Series Forecasting](https://www.youtube.com/watch?v=msFkHl7P28k)
+* [Data Science - Part X - Time Series Forecasting](https://www.youtube.com/watch?v=msFkHl7P28k)
