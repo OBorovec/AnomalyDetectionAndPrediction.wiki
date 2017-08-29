@@ -22,6 +22,7 @@
 * 2016: [Real-Time Anomaly Detection for Streaming Analytics](https://arxiv.org/pdf/1607.02480.pdf)
 * 2016: [Experience Report: System Log Analysis for Anomaly Detection](http://www.cse.cuhk.edu.hk/lyu/_media/conference/slhe_issre16.pdf?id=students%3Aphd&cache=cache)
 * 2016: [Machine-Learning Based Approaches for Anomaly Detection and Classification in Cellular Networks](http://tma.ifip.org/2016/papers/tma2016-final50.pdf)
+* 2017: [Data Improving in Time Series Using ARX and ANN Models](http://povinelli.eece.mu.edu/publications/papers/ieeetps2017.pdf)
 
 # Internet articles
 
