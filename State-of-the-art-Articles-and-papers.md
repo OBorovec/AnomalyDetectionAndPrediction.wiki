@@ -35,6 +35,7 @@ Detection in Real-Valued Time Series](https://pdfs.semanticscholar.org/7046/2f3c
 * [How to Decompose Time Series Data into Trend and Seasonality](http://machinelearningmastery.com/decompose-time-series-data-trend-seasonality/)
 * [Introduction to Anomaly Detection](https://www.datascience.com/blog/intro-to-anomaly-detection-learn-data-science-tutorials)
 * [Anomaly Detection in Time Series using Auto Encoders](http://philipperemy.github.io/anomaly-detection/)
+* [Implementing a statistical anomaly detector in Elasticsearch](https://www.elastic.co/blog/implementing-a-statistical-anomaly-detector-part-2)
 
 # Lectures
 * [Detection Algorithms for Biosurveillance: A tutorial](http://www.cs.cmu.edu/~./awm/tutorials/biosurv01.pdf)
