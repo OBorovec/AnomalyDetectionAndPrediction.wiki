@@ -25,6 +25,7 @@
 * 2016: [Machine-Learning Based Approaches for Anomaly Detection and Classification in Cellular Networks](http://tma.ifip.org/2016/papers/tma2016-final50.pdf)
 * 2016: [Exemplar Learning for Extremely Efficient Anomaly
 Detection in Real-Valued Time Series](https://pdfs.semanticscholar.org/7046/2f3c2304696ad823d13f43a21354928ec846.pdf)
+* 2016: [A Comparative Evaluation of Unsupervised Anomaly Detection Algorithms for Multivariate Data](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0152173)
 * 2017: [Data Improving in Time Series Using ARX and ANN Models](http://povinelli.eece.mu.edu/publications/papers/ieeetps2017.pdf)
 
 # Internet articles
