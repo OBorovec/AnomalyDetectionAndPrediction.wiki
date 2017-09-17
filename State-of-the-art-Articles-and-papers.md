@@ -15,6 +15,7 @@
 * 2015: [Proactive Failure Detection Learning Generation Patterns of Large-scale Network Logs](https://pdfs.semanticscholar.org/6b9d/2b40529b4464fdfffded76aff0d89704f9e5.pdf)
 * 2015: [Generic and Scalable Framework for Automated Time-series Anomaly Detection](https://s.yimg.com/ge/labs/v2/uploads/kdd2015.pdf)
      * https://github.com/cuhk-cse/loglizer
+* 2015: [Graph-based Anomaly Detection and Description: A Survey](https://arxiv.org/pdf/1404.4679.pdf)
 * 2016: [Automated IT System Failure Prediction: A Deep Learning Approach](https://www.researchgate.net/profile/Ke_Zhang47/publication/313456329_Automated_IT_system_failure_prediction_A_deep_learning_approach/links/58c80bb2aca2723ab167eff1/Automated-IT-system-failure-prediction-A-deep-learning-approach.pdf)
 * 2016: [Big Data Architecture for Capturing, Storing, Analyzing and Visualizing of Web Server Logs](http://52.172.159.94/index.php/indjst/article/viewFile/84173/67095)
 * 2016: [Event Regularity and Irregularity in a Time Unit](http://cs.brown.edu/courses/cs227/papers/event-regularity.pdf)
