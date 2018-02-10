@@ -1,5 +1,6 @@
 # Papers
 
+* 1999: [Temporal sequence learning and data reduction for anomaly detection](https://pdfs.semanticscholar.org/62fd/d44b8048848c5bd25cab55ff4913215da731.pdf)
 * 2007: [Anomaly detection: A survey](https://pdfs.semanticscholar.org/7b5a/c1fb5627addf92ad5804a6569a6cfa9385ac.pdf)
 * 2008: [Mining Console Logs for Large-Scale System Problem Detection](https://www.usenix.org/event/sysml08/tech/full_papers/xu/xu_html/)
 * 2009: [Online Anomaly Prediction for Robust Cluster Systems](http://ai2-s2-pdfs.s3.amazonaws.com/b83e/1b29469b3613081c435284ddabfc9dc91116.pdf)
